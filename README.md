@@ -62,6 +62,6 @@ Content/
 - Sci FI Hallway Asset Pack（Apoc / Fab 標準ライセンス）
 - Sci-Fi Lite Sample Pack（Lumax Studio / Fab 標準ライセンス）
 
-Fabの素材ファイルは再配布できないため、このリポジトリは非公開で運用してください。
+このリポジトリは課題提出のため、担当教員の指定により公開しています。`Content/Fab/` の素材は Fab 標準ライセンスに基づくもので、このプロジェクト以外での再利用・再配布はできません。
 
 仕様書の各項目と実装の対応は [Documents/実装ガイド.md](Documents/実装ガイド.md) を参照してください。
