@@ -53,20 +53,23 @@ Content/
 │ ├ UI/                 タイトル, HUD, ポーズ, ゲームオーバー, クリア
 │ ├ Input/              IMC_MyDefault, IA_*
 │ ├ Environment/        BP_TileField（壁・床パネルの自動配置）
-│ ├ Materials/          Master / Instances / Characters
+│ ├ Materials/          Master / Instances
+│ ├ Characters/         Belica 用の IK リグ・リターゲッター・リターゲット済みアニメ、M_Hidden
 │ ├ Meshes/             SM_Key
 │ ├ Effects/            N_SaveLight, M_SaveLight
 │ ├ Audio/              BGM / SE
 │ └ Levels/             L_Title, L_ChronoVault
-├ Characters/            UE標準マネキン（使用分のみ）
+├ Characters/            UE標準マネキン（アニメーションのリターゲット元）
 └ Fab/                   Fabの無料素材（使用分のみ・1024px以下に軽量化）
   ├ MagmaSciFiPistol/
+  ├ ParagonLtBelica/
   ├ SciFiHallway_Apoc/
   └ SciFiLite_LumaxStudio/
 ```
 
 ## 使用素材
 - Magma - Scifi Pistol（AF Creations / Fab 標準ライセンス）：ハンドガン
+- Paragon: Lt. Belica（Epic Games / Fab 標準ライセンス）：プレイヤー（標準スキン）と警備AI（HeavyArmor スキン）
 - Sci FI Hallway Asset Pack（Apoc / Fab 標準ライセンス）
 - Sci-Fi Lite Sample Pack（Lumax Studio / Fab 標準ライセンス）
 
