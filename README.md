@@ -60,11 +60,13 @@ Content/
 │ └ Levels/             L_Title, L_ChronoVault
 ├ Characters/            UE標準マネキン（使用分のみ）
 └ Fab/                   Fabの無料素材（使用分のみ・1024px以下に軽量化）
+  ├ MagmaSciFiPistol/
   ├ SciFiHallway_Apoc/
   └ SciFiLite_LumaxStudio/
 ```
 
 ## 使用素材
+- Magma - Scifi Pistol（AF Creations / Fab 標準ライセンス）：ハンドガン
 - Sci FI Hallway Asset Pack（Apoc / Fab 標準ライセンス）
 - Sci-Fi Lite Sample Pack（Lumax Studio / Fab 標準ライセンス）
 
