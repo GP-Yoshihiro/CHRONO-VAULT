@@ -40,7 +40,8 @@
 ```
 ChronoVault.uproject
 Config/                  プロジェクト設定
-Documents/               仕様書・課題資料・実装ガイド
+Documents/               仕様書・課題資料・実装ガイド・作業メモ
+SourceArt/Audio/         効果音の元ファイル（wav、自作音源）
 Content/
 ├ ChronoVault/           このゲームで制作したアセット
 │ ├ Core/               GameMode, GameInstance, PlayerController
